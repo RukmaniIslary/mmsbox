@@ -34,6 +34,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: baseUrl, lastModified: new Date(), priority: 1.0 },
     { url: `${baseUrl}/trending`, lastModified: new Date(), priority: 0.8 },
     { url: `${baseUrl}/latest`, lastModified: new Date(), priority: 0.8 },
+    { url: `${baseUrl}/forums`, lastModified: new Date(), priority: 0.5 },
     { url: `${baseUrl}/about`, lastModified: new Date(), priority: 0.3 },
     { url: `${baseUrl}/contact`, lastModified: new Date(), priority: 0.3 },
     { url: `${baseUrl}/privacy`, lastModified: new Date(), priority: 0.2 },
