@@ -4,9 +4,30 @@ import CategoryCards from '@/components/posts/CategoryCards';
 import HeroStripes from '@/components/ui/HeroStripes';
 import HeroSearch from '@/components/ui/HeroSearch';
 import Link from 'next/link';
+import type { Metadata } from 'next';
 
 export const revalidate = 60;
 export const dynamic = 'force-dynamic';
+
+const BASE_URL = process.env.NEXT_PUBLIC_APP_URL || 'https://mmsbox.site';
+
+export const metadata: Metadata = {
+  title: 'MMSBox – Trending Adult Media Directory',
+  description: 'MMSBox is an 18+ adult media directory. Browse trending, latest, and featured viral MMS content updated daily.',
+  alternates: { canonical: BASE_URL },
+  openGraph: {
+    title: 'MMSBox – Trending Adult Media Directory',
+    description: 'MMSBox is an 18+ adult media directory. Browse trending, latest, and featured viral MMS content updated daily.',
+    url: BASE_URL,
+    type: 'website',
+    siteName: 'MMSBox',
+  },
+  twitter: {
+    card: 'summary',
+    title: 'MMSBox – Trending Adult Media Directory',
+    description: 'MMSBox is an 18+ adult media directory. Browse trending, latest, and featured viral MMS content updated daily.',
+  },
+};
 
 async function getData() {
   const [latest, trending, featured, mostViewed, categories] = await Promise.all([
@@ -48,7 +69,24 @@ function SectionHead({ title, href }: { title: string; href?: string }) {
 export default async function HomePage() {
   const { latest, trending, featured, mostViewed, categories, heroPosts } = await getData();
 
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'MMSBox',
+    url: BASE_URL,
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: { '@type': 'EntryPoint', urlTemplate: `${BASE_URL}/search?q={search_term_string}` },
+      'query-input': 'required name=search_term_string',
+    },
+  };
+
   return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
     <div style={{ background: '#f7f7f7', minHeight: '100vh' }}>
 
       {/* Hero */}
@@ -131,6 +169,7 @@ export default async function HomePage() {
         )}
       </div>
     </div>
+    </>
   );
 }
 

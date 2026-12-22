@@ -5,7 +5,13 @@ import { Suspense } from 'react';
 import Pagination from '@/components/ui/Pagination';
 
 const PAGE_SIZE = 24;
-export const metadata: Metadata = { title: 'Latest Posts – MMSBox' };
+export const metadata: Metadata = {
+  title: 'Latest Posts – MMSBox',
+  description: 'Freshly added MMS content, updated daily. Browse the newest posts on MMSBox.',
+  alternates: { canonical: `${process.env.NEXT_PUBLIC_APP_URL || 'https://mmsbox.site'}/latest` },
+  openGraph: { title: 'Latest Posts – MMSBox', description: 'Freshly added MMS content, updated daily. Browse the newest posts on MMSBox.' },
+  twitter: { card: 'summary', title: 'Latest Posts – MMSBox', description: 'Freshly added MMS content, updated daily. Browse the newest posts on MMSBox.' },
+};
 
 interface Props { searchParams: Promise<{ page?: string; featured?: string }>; }
 

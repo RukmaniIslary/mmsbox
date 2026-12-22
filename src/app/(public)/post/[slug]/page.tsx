@@ -16,13 +16,26 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (!post) return { title: 'Post Not Found' };
 
+  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://mmsbox.site';
+  const url = `${baseUrl}/post/${post.slug}`;
+  const description = post.description || `Watch ${post.title} on MMSBox – 18+ adult media directory.`;
+
   return {
     title: post.title,
-    description: post.description || `Watch ${post.title} on MMSVault`,
+    description,
+    alternates: { canonical: url },
     openGraph: {
       title: post.title,
-      description: post.description || undefined,
-      images: [{ url: post.thumbnailUrl }],
+      description,
+      url,
+      images: [{ url: post.thumbnailUrl, width: 1280, height: 720, alt: post.title }],
+      type: 'article',
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: post.title,
+      description,
+      images: [post.thumbnailUrl],
     },
   };
 }
@@ -57,5 +70,25 @@ export default async function PostPage({ params }: Props) {
     });
   }
 
-  return <PostPageClient post={JSON.parse(JSON.stringify(post))} related={JSON.parse(JSON.stringify(related))} />;
+  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://mmsbox.site';
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: post.title,
+    description: post.description || `Watch ${post.title} on MMSBox.`,
+    thumbnailUrl: post.thumbnailUrl,
+    uploadDate: post.publishedAt?.toISOString() ?? post.createdAt.toISOString(),
+    contentUrl: post.externalUrl,
+    url: `${baseUrl}/post/${post.slug}`,
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <PostPageClient post={JSON.parse(JSON.stringify(post))} related={JSON.parse(JSON.stringify(related))} />
+    </>
+  );
 }
