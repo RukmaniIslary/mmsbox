@@ -175,7 +175,7 @@ export default function ForumsClient({ initialGroups }: { initialGroups: Group[]
             </h2>
             <div style={{ marginBottom: 14 }}>
               <label style={{ display: 'block', fontSize: 13, fontWeight: 600, color: '#333', marginBottom: 6 }}>Group Name *</label>
-              <input value={groupName} onChange={e => setGroupName(e.target.value)} style={inputStyle} placeholder="e.g. DESI VIDEOS AND PICS (DVP)" />
+              <input value={groupName} onChange={e => setGroupName(e.target.value)} style={inputStyle} placeholder="e.g. TRENDING VIDEOS AND PICS" />
             </div>
             <div style={{ marginBottom: 24 }}>
               <label style={{ display: 'block', fontSize: 13, fontWeight: 600, color: '#333', marginBottom: 6 }}>Display Order</label>

@@ -26,7 +26,7 @@ export default function Logo({ size = 'md' }: { size?: 'sm' | 'md' | 'lg' }) {
       <div style={{ lineHeight: 1.1 }}>
         <div style={{ fontWeight: 900, fontSize }}>
           <span style={{ background: 'linear-gradient(90deg, #EC4899, #8B5CF6)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>MMS</span>
-          <span style={{ color: '#111' }}>Vault</span>
+          <span style={{ color: '#111' }}>Box</span>
         </div>
         {size !== 'sm' && (
           <div style={{ fontSize: 10, color: '#999', letterSpacing: 1, textTransform: 'uppercase' }}>18+ Directory</div>

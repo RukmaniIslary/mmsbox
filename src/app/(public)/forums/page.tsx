@@ -1,7 +1,7 @@
 import { prisma } from '@/lib/db/prisma';
 import Link from 'next/link';
 
-export const metadata = { title: 'Forums – MMSVault' };
+export const metadata = { title: 'Forums – MMSBox' };
 
 export default async function ForumsPage() {
   const groups = await prisma.forumGroup.findMany({

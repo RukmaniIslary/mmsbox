@@ -4,15 +4,15 @@ import AgeGate from '@/components/layout/AgeGate';
 
 export const metadata: Metadata = {
   title: {
-    default: 'MMSVault – Trending Adult Media Directory',
-    template: '%s | MMSVault',
+    default: 'MMSBox – Trending Adult Media Directory',
+    template: '%s | MMSBox',
   },
   description:
-    'MMSVault – the premier 18+ adult media directory. Browse trending and latest viral content. Adults only.',
+    'MMSBox – the premier 18+ adult media directory. Browse trending and latest viral content. Adults only.',
   robots: { index: true, follow: true },
   openGraph: {
     type: 'website',
-    siteName: 'MMSVault',
+    siteName: 'MMSBox',
   },
   icons: {
     icon: '/favicon.svg',

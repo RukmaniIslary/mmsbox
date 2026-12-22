@@ -10,7 +10,7 @@ async function getPrisma() {
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://mmsvault.site';
+  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://mmsbox.site';
 
   let posts: Array<{ slug: string; updatedAt: Date }> = [];
   let categories: Array<{ slug: string; updatedAt: Date }> = [];

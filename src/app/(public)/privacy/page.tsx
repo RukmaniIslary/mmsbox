@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 
-export const metadata: Metadata = { title: 'Privacy Policy – MMSVault' };
+export const metadata: Metadata = { title: 'Privacy Policy – MMSBox' };
 
 const sections = [
   { title: '1. Information We Collect', content: 'We collect minimal information necessary to operate this service. We track anonymous page view counts and external link click counts on a per-post basis for analytics purposes. We do not collect personal information from site visitors.' },
@@ -8,7 +8,7 @@ const sections = [
   { title: '3. Analytics', content: 'We collect anonymous view and click statistics to understand which content is popular. These analytics do not include personally identifiable information. We store approximate IP addresses temporarily for abuse prevention only.' },
   { title: '4. Third-Party Content', content: 'This site links to external content hosted by third parties. When you click an external link, you leave our site and are subject to the privacy policies of the destination site. We are not responsible for third-party privacy practices.' },
   { title: '5. Data Retention', content: 'Anonymous analytics data is retained for up to 90 days. We do not retain personal information from visitors.' },
-  { title: '6. Your Rights', content: 'Since we do not collect personal information from visitors, there is no personal data to request, correct, or delete. For questions, contact us at privacy@mmsvault.com.' },
+  { title: '6. Your Rights', content: 'Since we do not collect personal information from visitors, there is no personal data to request, correct, or delete. For questions, contact us at privacy@mmsbox.com.' },
   { title: "7. Children's Privacy", content: 'This site is strictly for adults aged 18 and over. We do not knowingly collect any information from minors. If you believe a minor has accessed this site, contact us immediately.' },
   { title: '8. Changes', content: 'We may update this policy from time to time. Changes will be posted on this page with the updated date.' },
 ];

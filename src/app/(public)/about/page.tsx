@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 
-export const metadata: Metadata = { title: 'About Us – MMSVault' };
+export const metadata: Metadata = { title: 'About Us – MMSBox' };
 
 export default function AboutPage() {
   return (
@@ -8,12 +8,12 @@ export default function AboutPage() {
       <div style={{ maxWidth: 760, margin: '0 auto', padding: '48px 20px 80px' }}>
 
         <div style={{ borderBottom: '2px solid #111', paddingBottom: 20, marginBottom: 36 }}>
-          <h1 style={{ fontSize: 32, fontWeight: 900, color: '#111', marginBottom: 6 }}>About MMSVault</h1>
+          <h1 style={{ fontSize: 32, fontWeight: 900, color: '#111', marginBottom: 6 }}>About MMSBox</h1>
           <div style={{ width: 48, height: 4, background: '#e50935', borderRadius: 2 }} />
         </div>
 
         <p style={{ fontSize: 15, color: '#444', lineHeight: 1.8, marginBottom: 24 }}>
-          MMSVault is an 18+ adult media directory dedicated to curating and sharing viral adult content.
+          MMSBox is an 18+ adult media directory dedicated to curating and sharing viral adult content.
           Our platform provides a safe, organized, and professional environment for adults to discover trending media.
         </p>
 
@@ -35,7 +35,7 @@ export default function AboutPage() {
             },
             {
               title: '18 U.S.C. 2257 Compliance',
-              content: 'MMSVault is a directory and does not produce any content. All content linked from this site is produced by third parties. All models depicted in linked content were 18 years of age or older at the time of creation. Records are maintained by the respective content producers in compliance with 18 U.S.C. 2257.',
+              content: 'MMSBox is a directory and does not produce any content. All content linked from this site is produced by third parties. All models depicted in linked content were 18 years of age or older at the time of creation. Records are maintained by the respective content producers in compliance with 18 U.S.C. 2257.',
             },
             {
               title: 'Contact',

@@ -4,7 +4,7 @@ import bcrypt from 'bcryptjs';
 const prisma = new PrismaClient();
 
 async function main() {
-  const adminEmail = process.env.SEED_ADMIN_EMAIL || 'admin@dailyviralmms.com';
+  const adminEmail = process.env.SEED_ADMIN_EMAIL || 'admin@mmsbox.com';
   const adminPassword = process.env.SEED_ADMIN_PASSWORD || 'Admin@123456';
 
   if (!adminPassword || adminPassword.length < 8) {

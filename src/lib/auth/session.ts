@@ -2,7 +2,7 @@ import { SignJWT, jwtVerify } from 'jose';
 import { cookies } from 'next/headers';
 import { NextRequest, NextResponse } from 'next/server';
 
-const SESSION_COOKIE = 'dvm_admin_session';
+const SESSION_COOKIE = 'mmsbox_admin_session';
 const SESSION_DURATION = 60 * 60 * 24 * 7; // 7 days in seconds
 
 function getSecret(): Uint8Array {

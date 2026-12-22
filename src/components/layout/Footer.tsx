@@ -19,7 +19,7 @@ export default function Footer() {
               {/* Wordmark */}
               <div style={{ lineHeight: 1 }}>
                 <span style={{ fontWeight: 900, fontSize: 16, background: 'linear-gradient(90deg, #EC4899, #8B5CF6)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>MMS</span>
-                <span style={{ fontWeight: 900, fontSize: 16, color: '#fff' }}>Vault</span>
+                <span style={{ fontWeight: 900, fontSize: 16, color: '#fff' }}>Box</span>
               </div>
             </div>
             <p style={{ fontSize: 13, color: '#888', lineHeight: 1.7, maxWidth: 260 }}>
@@ -57,7 +57,7 @@ export default function Footer() {
         </div>
 
         <div style={{ borderTop: '1px solid #222', paddingTop: 24, display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: 10 }}>
-          <p style={{ fontSize: 12, color: '#555' }}>&copy; {new Date().getFullYear()} MMSVault. All rights reserved.</p>
+          <p style={{ fontSize: 12, color: '#555' }}>&copy; {new Date().getFullYear()} MMSBox. All rights reserved.</p>
           <p style={{ fontSize: 12, color: '#555' }}>All models are 18+. Compliant with 18 U.S.C. 2257.</p>
         </div>
       </div>

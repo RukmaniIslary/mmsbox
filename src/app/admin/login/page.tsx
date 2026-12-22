@@ -30,10 +30,10 @@ export default function AdminLoginPage() {
         {/* Logo */}
         <div style={{ textAlign: 'center', marginBottom: 32 }}>
           <div style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: 56, height: 56, background: 'linear-gradient(135deg,#00aff0,#0090cc)', borderRadius: 16, marginBottom: 16 }}>
-            <span style={{ color: '#fff', fontWeight: 900, fontSize: 16, letterSpacing: .5 }}>DV</span>
+            <span style={{ color: '#fff', fontWeight: 900, fontSize: 16, letterSpacing: .5 }}>MB</span>
           </div>
           <h1 style={{ fontSize: 22, fontWeight: 800, color: '#111', marginBottom: 4 }}>Admin Access</h1>
-          <p style={{ fontSize: 13, color: '#999' }}>MMSVault</p>
+          <p style={{ fontSize: 13, color: '#999' }}>MMSBox</p>
         </div>
 
         {/* Card */}

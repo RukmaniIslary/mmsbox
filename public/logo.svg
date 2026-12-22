@@ -10,7 +10,7 @@
     </linearGradient>
   </defs>
 
-  <!-- Icon: vault shield -->
+  <!-- Icon: box -->
   <rect x="2" y="4" width="40" height="40" rx="10" fill="url(#vg)"/>
   <!-- Lock body -->
   <rect x="13" y="22" width="18" height="14" rx="3" fill="white" opacity="0.95"/>
@@ -22,8 +22,8 @@
 
   <!-- Wordmark: MMS -->
   <text x="52" y="34" font-family="'Arial Black', 'Arial', sans-serif" font-weight="900" font-size="22" fill="url(#ag)" letter-spacing="-0.5">MMS</text>
-  <!-- Wordmark: Vault -->
-  <text x="103" y="34" font-family="'Arial Black', 'Arial', sans-serif" font-weight="900" font-size="22" fill="white" letter-spacing="-0.5">Vault</text>
+  <!-- Wordmark: Box -->
+  <text x="100" y="34" font-family="'Arial Black', 'Arial', sans-serif" font-weight="900" font-size="22" fill="white" letter-spacing="-0.5">Box</text>
   <!-- Tagline dot -->
   <circle cx="197" cy="31" r="3" fill="#EC4899"/>
 </svg>

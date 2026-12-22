@@ -5,7 +5,7 @@ import { Suspense } from 'react';
 import Pagination from '@/components/ui/Pagination';
 
 const PAGE_SIZE = 24;
-export const metadata: Metadata = { title: 'Trending – MMSVault' };
+export const metadata: Metadata = { title: 'Trending – MMSBox' };
 
 interface Props { searchParams: Promise<{ page?: string }>; }
 

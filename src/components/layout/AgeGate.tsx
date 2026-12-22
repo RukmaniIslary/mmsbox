@@ -6,12 +6,12 @@ export default function AgeGate({ children }: { children: React.ReactNode }) {
   const [confirmed, setConfirmed] = useState(true);
 
   useEffect(() => {
-    const stored = localStorage.getItem('dvm_age_confirmed');
+    const stored = localStorage.getItem('mmsbox_age_confirmed');
     if (stored !== 'true') setConfirmed(false);
   }, []);
 
   function handleConfirm() {
-    localStorage.setItem('dvm_age_confirmed', 'true');
+    localStorage.setItem('mmsbox_age_confirmed', 'true');
     setConfirmed(true);
   }
 

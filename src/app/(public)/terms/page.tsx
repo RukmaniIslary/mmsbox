@@ -1,10 +1,10 @@
 import type { Metadata } from 'next';
 
-export const metadata: Metadata = { title: 'Terms of Service – MMSVault' };
+export const metadata: Metadata = { title: 'Terms of Service – MMSBox' };
 
 const sections = [
   { title: '1. Age Requirement', content: 'You must be at least 18 years of age to access this website. By entering the site, you confirm that you are of legal age in your jurisdiction to view adult content. Minors are strictly prohibited from accessing this site.' },
-  { title: '2. Nature of Service', content: 'MMSVault is a directory and index service. We link to adult content hosted on third-party platforms. We do not host, upload, store, or distribute any media files directly.' },
+  { title: '2. Nature of Service', content: 'MMSBox is a directory and index service. We link to adult content hosted on third-party platforms. We do not host, upload, store, or distribute any media files directly.' },
   { title: '3. Acceptable Use', content: 'You agree to use this site for lawful purposes only. You may not attempt to circumvent security measures, access administrative functions, harvest data, or use automated tools to scrape content.' },
   { title: '4. Prohibited Content', content: 'This site strictly prohibits: content involving minors, non-consensual intimate imagery, stolen intimate content, content uploaded without authorization from all parties depicted, and any illegal sexual material. Violating content will be removed and reported to relevant authorities.' },
   { title: '5. External Links', content: 'We link to content on third-party websites. We have no control over those sites and are not responsible for their content, privacy practices, or terms of service. External links open in a new tab.' },

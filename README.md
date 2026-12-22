@@ -1,4 +1,4 @@
-# Daily Viral MMS
+# MMSBox
 
 A complete, production-ready 18+ adult media directory built with Next.js 16, TypeScript, Prisma, and PostgreSQL.
 
@@ -26,7 +26,7 @@ A complete, production-ready 18+ adult media directory built with Next.js 16, Ty
 ### 2. Clone and install
 
 ```bash
-cd daily-viral-mms
+cd mmsbox
 npm install
 ```
 
@@ -39,7 +39,7 @@ cp .env.example .env
 Edit `.env`:
 
 ```env
-DATABASE_URL="postgresql://USER:PASSWORD@HOST:5432/daily_viral_mms?schema=public"
+DATABASE_URL="postgresql://USER:PASSWORD@HOST:5432/mmsbox?schema=public"
 SESSION_SECRET="generate-a-long-random-secret-min-32-chars"
 NEXT_PUBLIC_APP_URL="http://localhost:3000"
 ```
@@ -52,7 +52,7 @@ node -e "console.log(require('crypto').randomBytes(32).toString('base64'))"
 ### 4. Create the database
 
 ```sql
-CREATE DATABASE daily_viral_mms;
+CREATE DATABASE mmsbox;
 ```
 
 ### 5. Run migrations
@@ -70,7 +70,7 @@ npx ts-node --project tsconfig.seed.json prisma/seed.ts
 ```
 
 Default credentials (change immediately):
-- Email: `admin@dailyviralmms.com`
+- Email: `admin@mmsbox.com`
 - Password: `Admin@123456`
 
 To use custom credentials:
@@ -165,7 +165,7 @@ npm start
 Use a process manager like PM2:
 ```bash
 npm install -g pm2
-pm2 start npm --name "daily-viral-mms" -- start
+pm2 start npm --name "mmsbox" -- start
 ```
 
 ---

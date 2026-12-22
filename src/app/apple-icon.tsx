@@ -57,7 +57,7 @@ export default function AppleIcon() {
           letterSpacing: -1,
         }}>
           <span style={{ color: '#EC4899' }}>MMS</span>
-          <span style={{ color: 'white' }}>Vault</span>
+          <span style={{ color: 'white' }}>Box</span>
         </div>
       </div>
     ),
