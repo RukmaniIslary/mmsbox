@@ -11,7 +11,7 @@ const DEFAULTS: Record<string, string> = {
   dmca_email: 'dmca@mmsbox.com',
   posts_per_page: '24',
   hero_title: 'MMSBox',
-  hero_subtitle: 'Discover the hottest trending viral content. Updated daily.',
+  hero_subtitle: 'Hot Desi MMS & Leaked Videos. Watch Free.',
   maintenance_mode: 'false',
 };
 
