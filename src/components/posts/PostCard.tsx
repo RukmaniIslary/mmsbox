@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { formatDistanceToNow } from '@/lib/utils/date';
+
 
 interface Props {
   post: {
@@ -19,8 +19,6 @@ function formatViews(n: number): string {
 }
 
 export default function PostCard({ post }: Props) {
-  const date = post.publishedAt || post.createdAt;
-
   return (
     <Link href={`/post/${post.slug}`} className="post-card" style={{ textDecoration: 'none', display: 'block' }}>
 
@@ -100,7 +98,7 @@ export default function PostCard({ post }: Props) {
       <div style={{ padding: '10px 12px 12px' }}>
         <h3 style={{
           fontSize: 13, fontWeight: 700, color: '#111',
-          lineHeight: 1.45, margin: '0 0 6px',
+          lineHeight: 1.45, margin: 0,
           display: '-webkit-box',
           WebkitLineClamp: 2,
           WebkitBoxOrient: 'vertical',
@@ -109,9 +107,6 @@ export default function PostCard({ post }: Props) {
           {post.title}
         </h3>
 
-        <div style={{ fontSize: 11, color: '#aaa' }}>
-          {formatDistanceToNow(new Date(date))}
-        </div>
       </div>
 
       <style>{`
